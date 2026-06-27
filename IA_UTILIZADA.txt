@@ -1,0 +1,10 @@
+IA utilizada: GitHub Copilot
+
+GitHub Copilot fue utilizado como apoyo durante el desarrollo del proyecto.
+
+Se utilizó para obtener sugerencias sobre:
+- Organización de la estructura HTML.
+- Estilos CSS.
+- Código JavaScript para el formulario.
+
+Las sugerencias fueron revisadas y adaptadas antes de incorporarlas al proyecto.
